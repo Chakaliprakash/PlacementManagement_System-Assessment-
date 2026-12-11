@@ -1,0 +1,87 @@
+CAMPUS PLACEMENT SYSTEM - SAMPLE TEST DATA
+====================================================
+Use these records as sample data while testing your project.
+Student format: ID | First Name | Last Name | Department | Semester Marks | Skills
+Job format: ID | Company | Job Title | Minimum Percentage
+
+IMPORTANT:
+- These are fictional sample records.
+- Student IDs and Job IDs start from 1.
+- Enter skills as comma-separated values when using the registration menu.
+- Semester marks are out of 100.
+
+50 DUMMY STUDENTS
+----------------------------------------------------
+01 | Aarav | Sharma | CSE | 82, 85, 78, 88, 84, 90 | JAVA, SQL, SPRING BOOT
+02 | Ananya | Reddy | IT | 91, 89, 93, 87, 90, 94 | PYTHON, SQL, HTML
+03 | Vihaan | Patel | ECE | 76, 80, 79, 82, 85, 81 | JAVA, DSA, MYSQL
+04 | Diya | Kumar | EEE | 68, 72, 70, 74, 76, 73 | C, JAVA, CSS
+05 | Aditya | Rao | Mechanical | 88, 86, 90, 92, 89, 91 | PYTHON, MACHINE LEARNING, SQL
+06 | Isha | Verma | Civil | 79, 83, 81, 85, 82, 87 | JAVA, GIT, REST API
+07 | Arjun | Nair | CSE | 95, 93, 96, 92, 94, 97 | JAVASCRIPT, REACT, HTML
+08 | Saanvi | Gupta | IT | 72, 75, 78, 74, 80, 77 | C++, DSA, JAVA
+09 | Reyansh | Mehta | AI & DS | 84, 82, 86, 88, 85, 89 | MYSQL, DBMS, JAVA
+10 | Aadhya | Singh | CSE | 65, 70, 68, 72, 74, 71 | SPRING BOOT, HIBERNATE, JAVA
+
+50 DUMMY JOBS
+----------------------------------------------------
+01 | Infosys | Java Developer | 60%
+02 | TCS | Graduate Engineer Trainee | 65%
+03 | Wipro | Software Engineer | 70%
+04 | Accenture | Associate Software Engineer | 75%
+05 | Cognizant | Backend Developer | 80%
+06 | Capgemini | Full Stack Developer | 55%
+07 | Tech Mahindra | Python Developer | 68%
+08 | HCLTech | QA Engineer | 72%
+09 | IBM | Automation Test Engineer | 78%
+10 | Deloitte | Cloud Support Associate | 85%
+11 | Amazon | Data Analyst | 60%
+12 | Microsoft | SQL Developer | 65%
+13 | Google | Application Developer | 70%
+14 | Oracle | DevOps Engineer | 75%
+15 | Salesforce | System Engineer | 80%
+16 | Zoho | Frontend Developer | 55%
+17 | Freshworks | Android Developer | 68%
+18 | LTIMindtree | Machine Learning Intern | 72%
+19 | Persistent Systems | Cybersecurity Analyst | 78%
+20 | Mphasis | Database Engineer | 85%
+21 | Hexaware | Java Backend Engineer | 60%
+22 | Virtusa | Technical Support Engineer | 65%
+23 | EPAM Systems | Software Development Engineer | 70%
+24 | UST | API Developer | 75%
+25 | NVIDIA | Network Engineer | 80%
+26 | Cisco | Site Reliability Engineer | 55%
+27 | Dell Technologies | Cloud Engineer | 68%
+28 | ServiceNow | Platform Engineer | 72%
+29 | PayPal | Business Analyst | 78%
+30 | JPMorgan Chase | Data Engineer | 85%
+31 | Goldman Sachs | Application Support Engineer | 60%
+32 | Wells Fargo | Web Developer | 65%
+33 | Coforge | Test Engineer | 70%
+34 | Birlasoft | AI Engineer | 75%
+35 | Mindtree | Product Support Engineer | 80%
+36 | Innominds | Junior Java Developer | 55%
+37 | ValueLabs | Spring Boot Developer | 68%
+38 | Cyient | Microservices Developer | 72%
+39 | Zensar | IT Analyst | 78%
+40 | KPMG | Associate Consultant | 85%
+41 | PwC | Technology Analyst | 60%
+42 | EY | Systems Associate | 65%
+43 | Genpact | Integration Developer | 70%
+44 | CGI | Release Engineer | 75%
+45 | Sopra Steria | Security Engineer | 80%
+46 | Fujitsu | Operations Analyst | 55%
+47 | Red Hat | ERP Developer | 68%
+48 | SAP | Mobile Application Developer | 72%
+49 | Adobe | Embedded Software Engineer | 78%
+50 | Qualcomm | Graduate Trainee | 85%
+
+SAMPLE TEST SCENARIOS
+----------------------------------------------------
+1. Register a student with marks: 80, 85, 78, 88, 84, 90.
+   Average = 84.17%. Try applying for a job requiring 75%.
+2. Register a student with marks: 60, 62, 58, 65, 61, 64.
+   Average = 61.67%. This student should not qualify for a job requiring 70%.
+3. Add a job, view all jobs, and apply using a valid Student ID and Job ID.
+4. In Admin Menu, view applications and change an application status to SELECTED or REJECTED.
+5. View reports to verify the student, job, and application counts.
