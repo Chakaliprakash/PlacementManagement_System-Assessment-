@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=PlacementManagement_System%20Assessment%20&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="PlacementManagement_System-Assessment- banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/PlacementManagement_System-Assessment-?style=flat-square)](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/PlacementManagement_System-Assessment-?style=flat-square)](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/PlacementManagement_System-Assessment-?style=flat-square)](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-/commits)
+
 # Campus Placement Management
 
 <p><em>A Java console application for campus recruitment, student eligibility, job applications, and placement administration.</em></p>
