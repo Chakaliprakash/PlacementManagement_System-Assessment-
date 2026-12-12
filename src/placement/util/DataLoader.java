@@ -50,11 +50,11 @@ public class DataLoader {
                     int[] marks = parseMarks(data[4]);
                     Set<String> skills = parseSkills(data[5]);
                     Student student = new Student(service.getNextStudentId(), data[1], data[2], data[3], marks, skills);
-                    service.registerStudent(student);
+                    service.registerStudent(student, false);
                 } else if (section.equals("JOBS") && data.length == 4) {
                     double minPct = Double.parseDouble(data[3].replace("%", "").trim());
                     Job job = new Job(service.getNextJobId(), data[1], data[2], minPct);
-                    service.addJob(job);
+                    service.addJob(job, false);
                 }
             }
         }

@@ -16,8 +16,14 @@ public class PlacementService {
     private final List<JobApplication> applications = new ArrayList<>();
 
     public void registerStudent(Student student) {
+        registerStudent(student, true);
+    }
+
+    public void registerStudent(Student student, boolean showMessage) {
         students.add(student);
-        System.out.println("Student Registered Successfully");
+        if (showMessage) {
+            System.out.println("Student Registered Successfully");
+        }
     }
 
     public void registerAdmin(Admin admin) {
@@ -26,8 +32,14 @@ public class PlacementService {
     }
 
     public void addJob(Job job) {
+        addJob(job, true);
+    }
+
+    public void addJob(Job job, boolean showMessage) {
         jobs.add(job);
-        System.out.println("Job Registered Successfully");
+        if (showMessage) {
+            System.out.println("Job Registered Successfully");
+        }
     }
 
     public void applyJob(JobApplication application) {
