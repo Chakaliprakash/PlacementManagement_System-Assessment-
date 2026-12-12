@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#243b80"/><stop offset="1" stop-color="#4f7cff"/></linearGradient><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:18px Arial;fill:#e2e8f0}.s{font:15px Arial;fill:#cbd5e1}.b{stroke:#7c9cff;stroke-width:2;rx:18}</style></defs>
+<rect width="1100" height="620" rx="24" fill="#101827"/>
+<text x="550" y="48" text-anchor="middle" class="h">SYSTEM ARCHITECTURE</text>
+<rect x="365" y="78" width="370" height="82" rx="18" fill="url(#g)"/><text x="550" y="112" text-anchor="middle" class="h">Main.java</text><text x="550" y="139" text-anchor="middle" class="s">Console menu &amp; user interaction</text>
+<path d="M550 160 V205" stroke="#8da8ff" stroke-width="3"/><path d="M540 194 L550 207 L560 194" fill="none" stroke="#8da8ff" stroke-width="3"/>
+<rect x="365" y="210" width="370" height="90" rx="18" fill="#23344f" class="b"/><text x="550" y="246" text-anchor="middle" class="h">PlacementService.java</text><text x="550" y="274" text-anchor="middle" class="s">Registration • Jobs • Applications • Reports</text>
+<path d="M550 300 V342 M180 342 H920 M180 342 V378 M550 342 V378 M920 342 V378" fill="none" stroke="#8da8ff" stroke-width="3"/>
+<rect x="65" y="380" width="230" height="112" rx="16" fill="#1b4a55" class="b"/><text x="180" y="420" text-anchor="middle" class="h">Model Layer</text><text x="180" y="451" text-anchor="middle" class="t">Student • Admin</text><text x="180" y="477" text-anchor="middle" class="t">Job • JobApplication</text>
+<rect x="435" y="380" width="230" height="112" rx="16" fill="#4b3b68" class="b"/><text x="550" y="420" text-anchor="middle" class="h">Utility Layer</text><text x="550" y="451" text-anchor="middle" class="t">DataLoader</text><text x="550" y="477" text-anchor="middle" class="t">Sample data from text file</text>
+<rect x="805" y="380" width="230" height="112" rx="16" fill="#594526" class="b"/><text x="920" y="420" text-anchor="middle" class="h">In-Memory Data</text><text x="920" y="451" text-anchor="middle" class="t">ArrayList collections</text><text x="920" y="477" text-anchor="middle" class="t">Runtime application state</text>
+<text x="550" y="555" text-anchor="middle" class="s">Java console application • Layered package organization • No database/web UI currently</text>
+</svg>
