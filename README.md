@@ -1,14 +1,12 @@
 <div align="center">
 
-# 🎓 Campus Placement Management System
+# Campus Placement Management
 
-### A Java console application to organize campus recruitment workflows
+<p><em>A Java console application for campus recruitment, student eligibility, job applications, and placement administration.</em></p>
 
-[![Java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk)](https://www.java.com/)
-[![Console App](https://img.shields.io/badge/Application-Console--Based-2563eb?style=for-the-badge)]()
-[![Status](https://img.shields.io/badge/Project-Academic%20Project-16a34a?style=for-the-badge)]()
+[Repository](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-) · [Issues](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
 
-**Student Registration · Job Management · Eligibility Checking · Application Tracking**
+<sub>Prakash Chakali · Project documentation</sub>
 
 </div>
 
@@ -181,3 +179,4 @@ These are ideas for future development, not features currently claimed as implem
 **Built with Java · Designed to make campus placement workflows more organized**
 
 </div>
+
